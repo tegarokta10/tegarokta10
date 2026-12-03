@@ -2,7 +2,7 @@
 
 **General Programmer** from Surabaya, Indonesia, with a background in Game Technology. I build web applications, backend systems, AI-powered tools, interactive software, and code-driven AI video.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-visit-0A0A0A?style=for-the-badge)](https://tegarokta10.github.io/Portofolio-Tegar/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-visit-0A0A0A?style=for-the-badge)](https://portofolio-tegar-okta.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tegar-oktariyani-virdan-044351287/)
 [![CV](https://img.shields.io/badge/CV-view-555555?style=for-the-badge)](https://drive.google.com/file/d/1vY7AU_Up4Q4dfQq0lxwnfniXvIWDGnyT/view?usp=sharing)
 
@@ -23,9 +23,9 @@ My experience began with games, but the problems I enjoy are broader: designing 
 
 ## Featured work
 
-See the full case studies on my [portfolio](https://tegarokta10.github.io/Portofolio-Tegar/). Selected repositories are pinned below.
+See the full case studies on my [portfolio](https://portofolio-tegar-okta.vercel.app/). Selected repositories are pinned below.
 
 ## Get in touch
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/tegar-oktariyani-virdan-044351287/)
-- 🌐 [Portfolio](https://tegarokta10.github.io/Portofolio-Tegar/)
+- 🌐 [Portfolio](https://portofolio-tegar-okta.vercel.app/)
